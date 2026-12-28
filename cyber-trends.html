@@ -23,6 +23,12 @@ img{max-width:100%;height:auto}
 @media (min-width:960px){nav[aria-label="תוכן העניינים"]{position:sticky;top:84px}}
 @media (max-width:959px){nav[aria-label="תוכן העניינים"]{display:none!important}}
 @media (max-width:640px){h1{font-size:34px!important;line-height:1.25!important}h2{font-size:25px!important}}
+@media (max-width:640px){header a{padding-top:12px!important;padding-bottom:12px!important}
+header>div{padding:2px 20px!important}
+.home header{top:-47px!important}
+.home header>div{padding:0 16px!important;gap:0!important}
+.home header nav{width:100%;flex-wrap:nowrap!important;justify-content:space-between;gap:6px!important;font-size:15px!important;white-space:nowrap}
+.home [id]{scroll-margin-top:44px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -151,7 +157,7 @@ img{max-width:100%;height:auto}
 <script>
 (function () {
   var nav = document.querySelector('nav[aria-label="תוכן העניינים"]');
-  if (!nav || !('IntersectionObserver' in window)) return;
+  if (!nav) return;
   var links = Array.prototype.slice.call(nav.querySelectorAll('a'));
   function mark(active) {
     links.forEach(function (a) {
@@ -166,12 +172,23 @@ img{max-width:100%;height:auto}
       dot.style.border = '1px solid ' + (on ? '#1D4ED8' : '#CBD5E1');
     });
   }
-  var byId = {};
-  links.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
-  var seen = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) { if (e.isIntersecting && byId[e.target.id]) mark(byId[e.target.id]); });
-  }, { rootMargin: '-90px 0px -60% 0px' });
-  Object.keys(byId).forEach(function (id) { var el = document.getElementById(id); if (el) seen.observe(el); });
+  var parts = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var chosen = false, waiting = false;
+  function update() {
+    waiting = false;
+    if (chosen) return;
+    var i = 0;
+    parts.forEach(function (el, n) { if (el && el.getBoundingClientRect().top <= 140) i = n; });
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) i = links.length - 1;
+    mark(links[i]);
+  }
+  // a clicked item stays marked until the reader scrolls on their own
+  links.forEach(function (a) { a.addEventListener('click', function () { chosen = true; mark(a); }); });
+  ['wheel', 'touchmove', 'keydown', 'pointerdown'].forEach(function (t) {
+    window.addEventListener(t, function (e) { if (!nav.contains(e.target)) chosen = false; }, { passive: true });
+  });
+  window.addEventListener('scroll', function () { if (!waiting) { waiting = true; requestAnimationFrame(update); } }, { passive: true });
+  update();
 })();
 </script>
 </body>
