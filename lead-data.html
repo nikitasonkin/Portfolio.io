@@ -8,6 +8,9 @@
 <meta property="og:title" content="נתוני לידים שאפשר לסמוך עליהם - ניקיטה סונקין">
 <meta property="og:description" content="מדידת לידים ולוח בקרה ב-Nano Solar Energy: מהטופס באתר ועד ליד שמור עם מקור ההגעה שלו.">
 <meta property="og:type" content="website">
+<link rel="alternate" hreflang="he" href="https://nikitasonkin.github.io/Portfolio.io/lead-data.html">
+<link rel="alternate" hreflang="en" href="https://nikitasonkin.github.io/Portfolio.io/en/lead-data.html">
+<link rel="alternate" hreflang="x-default" href="https://nikitasonkin.github.io/Portfolio.io/lead-data.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%231D4ED8%27/%3E%3Cpath d=%27M8 22V10l8 8V10M20 22V10h4%27 fill=%27none%27 stroke=%27white%27 stroke-width=%272.6%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,13 +19,26 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:#FFFFFF;font-family:Rubik,system-ui,sans-serif;color:#0F172A}
 a{color:#1D4ED8;text-decoration:none}a:hover{color:#1E3A8A}
+header nav{margin-inline-start:auto}
+header a.lang{border:1px solid #CBD5E1;border-radius:8px;padding:7px 12px;font-size:15px;font-weight:600;color:#0F172A}
+header a.lang:hover{border-color:#1D4ED8;color:#1D4ED8}
 a:focus-visible{outline:3px solid #1D4ED8;outline-offset:2px}
 h1,h2,h3,p{margin:0}
 img{max-width:100%;height:auto}
 [id]{scroll-margin-top:84px}
-@media (min-width:960px){nav[aria-label="תוכן העניינים"]{position:sticky;top:84px}}
-@media (max-width:959px){nav[aria-label="תוכן העניינים"]{display:none!important}}
+@media (min-width:960px){nav.toc{position:sticky;top:84px}}
+@media (max-width:959px){nav.toc{display:none!important}}
 @media (max-width:640px){h1{font-size:34px!important;line-height:1.25!important}h2{font-size:25px!important}}
+@media (max-width:640px){header a{padding-top:12px!important;padding-bottom:12px!important}
+header a.lang{padding:10px 12px!important;margin:2px 0;line-height:1.3}
+header>div{padding:2px 20px!important}
+.home header{top:-47px!important}
+header>div{gap:4px 14px!important}
+.home header>div{padding:0 16px!important;gap:0!important}
+.home header nav{order:3}
+.home header nav{width:100%;flex-wrap:nowrap!important;justify-content:space-between;gap:6px!important;font-size:15px!important;white-space:nowrap}
+.home [id]{scroll-margin-top:44px}}
+@media (max-width:374px){header>div{gap:4px 8px!important;padding-left:14px!important;padding-right:14px!important}header a{font-size:16px!important}header nav,header nav a{font-size:14px!important}header a.lang{font-size:13px!important;padding:10px 8px!important}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -33,6 +49,7 @@ img{max-width:100%;height:auto}
 <nav style="display: flex; flex-wrap: wrap; gap: 22px; align-items: center; font-size: 16px">
 <a href="index.html" style="font-weight: 500; padding: 10px 0">→ כל הפרויקטים</a>
 </nav>
+<a class="lang" href="en/lead-data.html" lang="en" hreflang="en" dir="ltr">English</a>
 </div>
 </header>
 <section style="background: #F3F6FB">
@@ -48,7 +65,7 @@ img{max-width:100%;height:auto}
 </div>
 </section>
 <div style="max-width: 1120px; margin: 0 auto; padding: 44px 32px 72px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
-<nav aria-label="תוכן העניינים" style="flex: 1 1 200px; min-width: 0; max-width: 250px; background: #F3F6FB; border: 1px solid #E2E8F0; border-radius: 14px; padding: 18px 14px; display: flex; flex-direction: column; gap: 4px">
+<nav class="toc" aria-label="תוכן העניינים" style="flex: 1 1 200px; min-width: 0; max-width: 250px; background: #F3F6FB; border: 1px solid #E2E8F0; border-radius: 14px; padding: 18px 14px; display: flex; flex-direction: column; gap: 4px">
 <p style="font-size: 14px; font-weight: 700; color: #0F172A; padding: 0 8px 10px">בפרויקט הזה</p>
 <a href="#brief" style="display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 600; color: #0F172A; padding: 8px; border-radius: 10px; background: #FFFFFF; border: 1px solid #BFDBFE"><span style="width: 26px; height: 26px; border-radius: 50%; background: #1D4ED8; color: #FFFFFF; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0">1</span>בקצרה</a>
 <a href="#question" style="display: flex; align-items: center; gap: 10px; font-size: 15px; color: #334155; padding: 9px; border-radius: 10px"><span style="width: 26px; height: 26px; border-radius: 50%; background: #FFFFFF; border: 1px solid #CBD5E1; color: #334155; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-sizing: border-box">2</span>השאלה העסקית</a>
@@ -170,8 +187,8 @@ img{max-width:100%;height:auto}
 
 <script>
 (function () {
-  var nav = document.querySelector('nav[aria-label="תוכן העניינים"]');
-  if (!nav || !('IntersectionObserver' in window)) return;
+  var nav = document.querySelector('nav.toc');
+  if (!nav) return;
   var links = Array.prototype.slice.call(nav.querySelectorAll('a'));
   function mark(active) {
     links.forEach(function (a) {
@@ -186,12 +203,23 @@ img{max-width:100%;height:auto}
       dot.style.border = '1px solid ' + (on ? '#1D4ED8' : '#CBD5E1');
     });
   }
-  var byId = {};
-  links.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
-  var seen = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) { if (e.isIntersecting && byId[e.target.id]) mark(byId[e.target.id]); });
-  }, { rootMargin: '-90px 0px -60% 0px' });
-  Object.keys(byId).forEach(function (id) { var el = document.getElementById(id); if (el) seen.observe(el); });
+  var parts = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var chosen = false, waiting = false;
+  function update() {
+    waiting = false;
+    if (chosen) return;
+    var i = 0;
+    parts.forEach(function (el, n) { if (el && el.getBoundingClientRect().top <= 140) i = n; });
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) i = links.length - 1;
+    mark(links[i]);
+  }
+  // a clicked item stays marked until the reader scrolls on their own
+  links.forEach(function (a) { a.addEventListener('click', function () { chosen = true; mark(a); }); });
+  ['wheel', 'touchmove', 'keydown', 'pointerdown'].forEach(function (t) {
+    window.addEventListener(t, function (e) { if (!nav.contains(e.target)) chosen = false; }, { passive: true });
+  });
+  window.addEventListener('scroll', function () { if (!waiting) { waiting = true; requestAnimationFrame(update); } }, { passive: true });
+  update();
 })();
 </script>
 </body>
