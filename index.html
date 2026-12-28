@@ -1,618 +1,164 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="he" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Nikita Sonkin — Data Analyst & AI Solutions Developer</title>
-  <meta name="description" content="Production AI systems, data pipelines, and BI dashboards. Portfolio of Nikita Sonkin — Data Analyst (BI) and AI Solutions Developer based in Israel.">
-  <meta name="author" content="Nikita Sonkin">
-  <meta name="theme-color" content="#1a1410">
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="Nikita Sonkin — Data Analyst & AI Solutions Developer">
-  <meta property="og:description" content="Production AI systems, data pipelines, and BI dashboards.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://nikitasonkin.github.io/Portfolio.io/">
-  <meta property="og:locale" content="en_US">
-  <meta property="og:image" content="https://nikitasonkin.github.io/Portfolio.io/images/og-image.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-
-  <!-- Twitter -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Nikita Sonkin — Data Analyst & AI Solutions Developer">
-  <meta name="twitter:description" content="Production AI systems, data pipelines, and BI dashboards.">
-  <meta name="twitter:image" content="https://nikitasonkin.github.io/Portfolio.io/images/og-image.png">
-
-  <!-- Favicon: amber prompt symbol on warm-black -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%231a1410'/%3E%3Ctext x='3' y='13' fill='%23FFB000' font-family='monospace' font-size='13' font-weight='bold'%3E%3E%3C/text%3E%3C/svg%3E">
-
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-
-  <!-- Stylesheet -->
-  <link rel="stylesheet" href="assets/css/main.css">
-
-  <!-- Schema.org Person -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Nikita Sonkin",
-    "jobTitle": "Data Analyst and AI Solutions Developer",
-    "url": "https://nikitasonkin.github.io/Portfolio.io/",
-    "sameAs": [
-      "https://www.linkedin.com/in/nikita-sonkin/",
-      "https://github.com/nikitasonkin"
-    ],
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Rishon LeZion",
-      "addressCountry": "IL"
-    },
-    "email": "nikita.sonkin@gmail.com",
-    "knowsAbout": [
-      "Data Analysis",
-      "Business Intelligence",
-      "Artificial Intelligence",
-      "Multi-Agent Systems",
-      "Power BI",
-      "PostgreSQL",
-      "Python"
-    ]
-  }
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ניקיטה סונקין - Data Analyst</title>
+<meta name="description" content="דאטה אנליסט: הגדרת מדדים, בדיקת איכות נתונים, ניתוח ב-SQL וב-Python, דשבורדים ב-Power BI, תובנות והמלצות.">
+<meta property="og:title" content="ניקיטה סונקין - Data Analyst">
+<meta property="og:description" content="דאטה אנליסט: הגדרת מדדים, בדיקת איכות נתונים, ניתוח ב-SQL וב-Python, דשבורדים ב-Power BI, תובנות והמלצות.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%231D4ED8%27/%3E%3Cpath d=%27M8 22V10l8 8V10M20 22V10h4%27 fill=%27none%27 stroke=%27white%27 stroke-width=%272.6%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;background:#FFFFFF;font-family:Rubik,system-ui,sans-serif;color:#0F172A}
+a{color:#1D4ED8;text-decoration:none}a:hover{color:#1E3A8A}
+a:focus-visible{outline:3px solid #1D4ED8;outline-offset:2px}
+h1,h2,h3,p{margin:0}
+img{max-width:100%;height:auto}
+[id]{scroll-margin-top:84px}
+@media (min-width:960px){nav[aria-label="תוכן העניינים"]{position:sticky;top:84px}}
+@media (max-width:959px){nav[aria-label="תוכן העניינים"]{display:none!important}}
+@media (max-width:640px){h1{font-size:34px!important;line-height:1.25!important}h2{font-size:25px!important}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
-
-<!-- Boot sequence overlay -->
-<div class="boot-overlay" id="boot-overlay">
-  <div class="boot-line" id="boot-1">[<span class="ok">OK</span>] loading JetBrains Mono font...</div>
-  <div class="boot-line" id="boot-2">[<span class="ok">OK</span>] initializing CRT display...</div>
-  <div class="boot-line" id="boot-3">[<span class="ok">OK</span>] mounting ./projects (6 entries)...</div>
-  <div class="boot-line" id="boot-4">[<span class="ok">OK</span>] loading skills.json...</div>
-  <div class="boot-line" id="boot-5">[<span class="ok">OK</span>] establishing session...</div>
-  <div class="boot-line boot-ready" id="boot-6">guest@nikita-sonkin:~$ ready.</div>
-</div>
-
-<!-- Navigation -->
-<nav id="nav">
-  <div class="nav-inner">
-    <a href="#hero" class="nav-brand">nikita-sonkin</a>
-    <button class="sound-toggle" id="sound-toggle" aria-label="Toggle sound effects" title="Toggle sound">♪ on</button>
-    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <div class="nav-links">
-      <a href="#projects">~/projects</a>
-      <a href="#experience">~/experience</a>
-      <a href="#about">~/about</a>
-      <a href="#skills">~/skills</a>
-      <a href="#contact">~/contact</a>
-    </div>
-  </div>
+<header style="background: #FFFFFF; border-bottom: 1px solid #E2E8F0; position: sticky; top: 0; z-index: 5">
+<div style="max-width: 1120px; margin: 0 auto; padding: 14px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<a href="index.html" style="font-weight: 700; font-size: 19px; color: #0F172A">ניקיטה סונקין</a>
+<nav style="display: flex; flex-wrap: wrap; gap: 22px; align-items: center; font-size: 16px">
+<a href="#projects" style="color: #334155; padding: 10px 0">פרויקטים</a><a href="#method" style="color: #334155; padding: 10px 0">איך אני עובד</a><a href="#experience" style="color: #334155; padding: 10px 0">ניסיון וכלים</a><a href="#contact" style="color: #334155; padding: 10px 0">יצירת קשר</a>
 </nav>
-
-<main>
-
-  <!-- Hero ===================================================== -->
-  <section id="hero" class="section section--hero">
-
-    <div class="terminal-block">
-      <div class="line">
-        <span class="prompt">guest@nikita-sonkin:~$</span> whoami
-      </div>
-      <h1 class="hero-name">Nikita Sonkin</h1>
-      <div class="kv"><span class="dim">role</span>Data Analyst (BI) · AI Solutions Developer</div>
-      <div class="kv"><span class="dim">location</span>Rishon LeZion, IL</div>
-    </div>
-
-    <div class="impact-strip">
-      <div class="impact-item">
-        <span class="impact-num" data-count-to="3">0</span>
-        <span class="impact-label">production systems</span>
-      </div>
-      <div class="impact-item">
-        <span class="impact-num" data-count-to="500">0</span><span class="impact-plus">+</span>
-        <span class="impact-label">events processed daily</span>
-      </div>
-      <div class="impact-item">
-        <span class="impact-num" data-count-to="23">0</span><span class="impact-plus">+</span>
-        <span class="impact-label">AI agents deployed</span>
-      </div>
-      <div class="impact-item">
-        <span class="impact-num" data-count-to="60">0</span><span class="impact-plus">%</span>
-        <span class="impact-label">query perf improvement</span>
-      </div>
-    </div>
-
-    <div class="terminal-block">
-      <div class="line">
-        <span class="prompt">guest@nikita-sonkin:~$</span> cat ./about.md | head -3
-      </div>
-      <div class="line">I build end-to-end production systems &mdash; not prototypes.</div>
-      <div class="line">Multi-agent AI platforms, automated data pipelines,</div>
-      <div class="line">BI dashboards, and full-stack AI-powered tools.</div>
-    </div>
-
-    <div class="terminal-block">
-      <div class="line" style="margin-bottom: 12px;">
-        <span class="prompt">guest@nikita-sonkin:~$</span> ls ./
-      </div>
-      <div class="tag-row">
-        <a href="#projects" class="tag">projects/</a>
-        <a href="#experience" class="tag">experience/</a>
-        <a href="#skills" class="tag">skills/</a>
-        <a href="#contact" class="tag">contact.txt</a>
-      </div>
-    </div>
-
-    <div class="hero-cta">
-      <a href="#projects" class="cta cta--primary">[ View projects ]</a>
-      <a href="assets/files/Nikita_Sonkin_Resume_EN.pdf" class="cta" download>[ CV (EN) ]</a>
-      <a href="assets/files/Nikita_Sonkin_Resume_HE.pdf" class="cta" download>[ CV (HE) ]</a>
-      <a href="#contact" class="cta">[ Contact ]</a>
-    </div>
-
-    <div class="cursor-line">
-      <span class="prompt">guest@nikita-sonkin:~$</span><span class="cursor"></span>
-    </div>
-
-  </section>
-
-  <!-- Now ===================================================== -->
-  <section id="now" class="section" data-reveal>
-    <h2 class="section-heading">$ cat ./now.md</h2>
-    <div class="now-block">
-      <p>Building <strong>Investor</strong> &mdash; a 24-agent AI investment research platform with an 18-gate signal correlation pipeline. Currently implementing multi-source data fusion across yfinance, Finnhub, FRED, and SEC Edgar into a DuckDB analytical store.</p>
-      <p class="dim">// actively shipping &mdash; updates weekly</p>
-    </div>
-  </section>
-
-  <!-- Projects ===================================================== -->
-  <section id="projects" class="section" data-reveal>
-    <h2 class="section-heading">$ ls ./projects/ --detailed</h2>
-
-    <div data-reveal-stagger>
-
-    <!-- Project 1: Nano Solar Shine -->
-    <article class="project">
-      <header class="project-header">
-        <h3 class="project-title">Nano Solar Shine</h3>
-        <span class="status status--live">[ LIVE · PRODUCTION ]</span>
-      </header>
-      <div class="project-screenshot">
-        <div class="ascii-mock">┌─────────────────────────────────────────┐
-│  ☀ Nano Solar Shine                     │
-│  ┌──────┐  ┌──────┐  ┌──────┐          │
-│  │ ROI  │  │ Calc │  │ Blog │          │
-│  └──────┘  └──────┘  └──────┘          │
-└─────────────────────────────────────────┘</div>
-      </div>
-      <div class="project-role">CTO · Lead Developer & Architect (2025&ndash;Present)</div>
-      <p class="project-desc">A full-stack solar industry platform I architected and shipped end-to-end. React + TypeScript frontend, Strapi CMS backend, PostgreSQL on Railway, custom CI/CD with 5-stage validation, and an integrated 23-agent Claude AI development system for accelerated delivery.</p>
-      <ul class="project-highlights">
-        <li>60% query response improvement via PostgreSQL schema optimization</li>
-        <li>End-to-end analytics pipeline (GA4 + GTM, 20+ tracked KPIs)</li>
-        <li>Custom solar ROI calculator with API-validated business logic</li>
-        <li>Bilingual (HE/EN), accessibility-compliant (Israeli standard 5568)</li>
-      </ul>
-      <div class="project-tech">
-        <span class="dim">Tech:</span> React · TypeScript · Strapi CMS · PostgreSQL · GA4 · GTM · GitHub Actions · Railway · Cloudinary · Resend
-      </div>
-      <div class="project-links">
-        <a href="https://nanosolarenergy.com" target="_blank" rel="noopener" class="link-tag">[ visit_site ]</a>
-      </div>
-    </article>
-
-    <!-- Project 2: Investor -->
-    <article class="project">
-      <header class="project-header">
-        <h3 class="project-title">Investor</h3>
-        <span class="status status--wip">[ IN ACTIVE DEVELOPMENT ]</span>
-      </header>
-      <div class="project-screenshot">
-        <div class="ascii-mock">┌─────────────────────────────────────────┐
-│  $ investor analyze --ticker AAPL       │
-│  ▸ 24 agents active · 18 gates passed  │
-│  ▸ signal: STRONG BUY (confidence 0.87)│
-│  ▸ sources: yfinance·FRED·SEC·Finnhub  │
-└─────────────────────────────────────────┘</div>
-      </div>
-      <div class="project-role">Solo developer · architect</div>
-      <p class="project-desc">A Python-based multi-agent investment research platform. 24 specialized Claude AI sub-agents collaborate across an 18-gate signal correlation pipeline, integrating market data, macroeconomic indicators, and SEC filings into a DuckDB analytical store. Designed for explainable signal generation with full audit trails.</p>
-      <ul class="project-highlights">
-        <li>24-agent collaborative architecture</li>
-        <li>18-gate signal correlation pipeline</li>
-        <li>Multi-source data fusion (yfinance · Finnhub · FRED · SEC Edgar)</li>
-        <li>DuckDB columnar store for fast analytical queries</li>
-      </ul>
-      <div class="project-tech">
-        <span class="dim">Tech:</span> Python · Claude AI · DuckDB · yfinance · Finnhub · FRED API · SEC Edgar · Pandas · NumPy
-      </div>
-      <div class="project-note dim">// no public links &mdash; system in active development</div>
-    </article>
-
-    <!-- Project 3: Cybersecurity Intelligence Pipeline @ DT -->
-    <article class="project">
-      <header class="project-header">
-        <h3 class="project-title">Cybersecurity Intelligence Pipeline @ Deutsche Telekom</h3>
-        <span class="status status--live">[ PRODUCTION ]</span>
-      </header>
-      <div class="project-screenshot">
-        <div class="ascii-mock">┌─────────────────────────────────────────┐
-│  CyberNewsBot v2.0 · Pipeline Active   │
-│  ▸ 500+ articles/day · 12 RSS feeds    │
-│  ▸ BART summarize → DBSCAN cluster     │
-│  ▸ → Power BI dashboard (live)         │
-└─────────────────────────────────────────┘</div>
-      </div>
-      <div class="project-role">Intern, Cybersecurity Analytics Team (Jan&ndash;Aug 2025)</div>
-      <p class="project-desc">End-to-end intelligence pipeline aggregating 500+ articles per day across RSS feeds, applying AI-powered NLP for summarization and topic clustering, then surfacing trends to security leadership through Power BI dashboards.</p>
-      <ul class="project-highlights">
-        <li>500+ articles processed daily with concurrency-safe execution</li>
-        <li>BART-based summarization (facebook/bart-large-cnn) on GPU</li>
-        <li>SentenceTransformer embeddings + DBSCAN clustering for trend discovery</li>
-        <li>Live Power BI dashboards consumed by security leadership weekly</li>
-      </ul>
-      <div class="project-tech">
-        <span class="dim">Tech:</span> Python · newspaper3k · BART · SentenceTransformer · DBSCAN · SQL · Power BI · Telegram · Microsoft Teams
-      </div>
-      <div class="project-links">
-        <a href="https://github.com/nikitasonkin/CyberNewsBot" target="_blank" rel="noopener" class="link-tag">[ pipeline_repo ]</a>
-        <a href="https://github.com/nikitasonkin/CyberBot-Analyst-Project" target="_blank" rel="noopener" class="link-tag">[ analyst_repo ]</a>
-        <a href="https://github.com/nikitasonkin/CyberBotPowerBI" target="_blank" rel="noopener" class="link-tag">[ powerbi_repo ]</a>
-      </div>
-    </article>
-
-    <!-- Project 4: WWL Sales Analytics -->
-    <article class="project">
-      <header class="project-header">
-        <h3 class="project-title">WWL Sales Analytics</h3>
-        <span class="status status--done">[ COMPLETE ]</span>
-      </header>
-      <p class="project-desc">Production-ready analytics toolkit of 10 advanced T-SQL queries against Microsoft&rsquo;s Wide World Importers database &mdash; covering yearly revenue, customer LTV, product profitability, churn detection, and seasonal trends.</p>
-      <div class="project-tech">
-        <span class="dim">Tech:</span> T-SQL · SQL Server · Wide World Importers
-      </div>
-      <div class="project-links">
-        <a href="https://github.com/nikitasonkin/WWL-Sales-Analytics" target="_blank" rel="noopener" class="link-tag">[ github ]</a>
-      </div>
-    </article>
-
-    <!-- Project 5: AdventureWorks Sales Schema -->
-    <article class="project">
-      <header class="project-header">
-        <h3 class="project-title">AdventureWorks Sales Schema</h3>
-        <span class="status status--done">[ COMPLETE ]</span>
-      </header>
-      <p class="project-desc">End-to-end relational database project: schema design, data loading from AdventureWorks2022, and analytical queries showcasing dimensional modeling and ETL workflows.</p>
-      <div class="project-tech">
-        <span class="dim">Tech:</span> SQL Server · T-SQL · AdventureWorks2022
-      </div>
-      <div class="project-links">
-        <a href="https://github.com/nikitasonkin/AdventureWorks-Sales-Schema-" target="_blank" rel="noopener" class="link-tag">[ github ]</a>
-      </div>
-    </article>
-
-    <!-- Project 6: Happiness & Health Analysis -->
-    <article class="project">
-      <header class="project-header">
-        <h3 class="project-title">Happiness & Health Analysis</h3>
-        <span class="status status--done">[ COMPLETE ]</span>
-      </header>
-      <p class="project-desc">Statistical analysis pipeline exploring relationships between social support, corruption, life expectancy, GDP, and global happiness. Correlation, regression, and interactive visualizations.</p>
-      <div class="project-tech">
-        <span class="dim">Tech:</span> Python · Pandas · NumPy · scikit-learn · Matplotlib · Seaborn · Plotly
-      </div>
-      <div class="project-links">
-        <a href="https://github.com/nikitasonkin/-Happiness-and-Health-Analysis" target="_blank" rel="noopener" class="link-tag">[ github ]</a>
-      </div>
-    </article>
-
-    </div>
-  </section>
-
-  <!-- About ===================================================== -->
-  <section id="about" class="section" data-reveal>
-    <h2 class="section-heading">$ cat ./about.md</h2>
-
-    <div class="about-grid">
-      <div class="about-text">
-        <p>I&rsquo;m a data analyst and AI developer who builds end-to-end production systems &mdash; not prototypes. My work spans multi-agent AI platforms, automated analytics pipelines, BI dashboards, and full-stack data tools.</p>
-
-        <p>In the last two years I&rsquo;ve shipped a <span class="stat-counter" data-count-to="23">0</span>+ agent autonomous Claude AI system, a cybersecurity intelligence pipeline at Deutsche Telekom processing <span class="stat-counter" data-count-to="500">0</span>+ articles per day, Power BI dashboards driving security leadership decisions, and a live React + Strapi solar industry platform with custom analytics and an ROI calculator.</p>
-
-        <p>Background: B.A. in Management Information Systems plus a Data Analyst Professional Certification. Combat soldier and Staff Sergeant in the IDF Paratroopers Brigade &mdash; where ownership and delivery under pressure became second nature.</p>
-
-        <p>Currently seeking roles in <strong>Data Science · Data Engineering · BI Analytics · AI Solutions Development</strong>.</p>
-      </div>
-
-      <div class="about-photo">
-        <div class="photo-frame">
-          <img src="images/NSPORTFOLIO.png" alt="Nikita Sonkin" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-          <div class="photo-placeholder" style="display: none;">
-            <div class="ascii">  ╭───╮
-  │ ?  │
-  ╰───╯  </div>
-            <span>user.jpg</span>
-            <span class="dim">replace with photo</span>
-          </div>
-        </div>
-        <div class="photo-caption">user.jpg</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- GitHub Activity ===================================================== -->
-  <section id="github" class="section" data-reveal>
-    <h2 class="section-heading">$ gh api /users/nikitasonkin/events --limit 5</h2>
-    <div class="github-widget">
-      <div class="gh-header">
-        <span class="gh-user">nikitasonkin</span>
-        <a href="https://github.com/nikitasonkin" target="_blank" rel="noopener" class="link-tag">[ open profile ]</a>
-      </div>
-      <div class="gh-activity" id="gh-activity">
-        <div class="line dim">loading recent activity...</div>
-      </div>
-      <div class="gh-stats" id="gh-stats"></div>
-    </div>
-  </section>
-
-  <!-- Experience ===================================================== -->
-  <section id="experience" class="section" data-reveal>
-    <h2 class="section-heading">$ git log --author="Nikita Sonkin"</h2>
-
-    <div class="experience-list" data-reveal-stagger>
-
-      <div class="exp-item">
-        <div class="exp-header">
-          <span class="exp-marker">*</span>
-          <span class="exp-date">2025 &mdash; present</span>
-          <span class="exp-company">Nano Solar Shine</span>
-          <span class="dim">·</span>
-          <span class="exp-role">CTO · Lead Developer & Architect</span>
-        </div>
-        <div class="exp-desc">Full ownership of architecture, dev, deployment, ops. Built 23+ agent Claude AI dev system. PostgreSQL schema design (60% perf gain). Custom ROI calculator. End-to-end analytics with 20+ KPIs. CI/CD pipeline.</div>
-      </div>
-
-      <div class="exp-item">
-        <div class="exp-header">
-          <span class="exp-marker">*</span>
-          <span class="exp-date">2025 jan &mdash; aug</span>
-          <span class="exp-company">Deutsche Telekom (Ramat Gan)</span>
-          <span class="dim">·</span>
-          <span class="exp-role">Intern</span>
-        </div>
-        <div class="exp-desc">Built CyberNewsBot pipeline (500+ articles/day). Designed Power BI dashboards for security leadership. Authored AI/ML technical docs enabling onboarding for 20+ team members.</div>
-      </div>
-
-      <div class="exp-item">
-        <div class="exp-header">
-          <span class="exp-marker">*</span>
-          <span class="exp-date">2023 &mdash; 2024</span>
-          <span class="exp-company">Rewire</span>
-          <span class="dim">·</span>
-          <span class="exp-role">CRM Systems Analyst</span>
-        </div>
-        <div class="exp-desc">Implemented Zoho CRM with 15+ Make-based automated workflows. Reduced manual data entry by ~40%. Designed integration architecture for cross-system data consistency.</div>
-      </div>
-
-      <div class="exp-item">
-        <div class="exp-header">
-          <span class="exp-marker">*</span>
-          <span class="exp-date">2022 &mdash; 2023</span>
-          <span class="exp-company">Teva (Tel Aviv)</span>
-          <span class="dim">·</span>
-          <span class="exp-role">IT Specialist</span>
-        </div>
-        <div class="exp-desc">Led domain migration for 5,000+ users. Active Directory permissions management. Technical support for international Israel/global teams.</div>
-      </div>
-
-      <div class="exp-item">
-        <div class="exp-header">
-          <span class="exp-marker">*</span>
-          <span class="exp-date">2017 &mdash; 2020</span>
-          <span class="exp-company">IDF Paratroopers Brigade</span>
-          <span class="dim">·</span>
-          <span class="exp-role">Combat Soldier, Staff Sergeant</span>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- Testimonial ===================================================== -->
-  <section id="testimonials" class="section" data-reveal>
-    <h2 class="section-heading">$ cat ./references.log</h2>
-
-    <div class="testimonial">
-      <div class="testimonial-quote">Nikita consistently delivered production-grade systems under tight deadlines. His cybersecurity intelligence pipeline became a core tool for our security leadership within weeks of deployment.</div>
-      <div class="testimonial-author">&mdash; <strong>Cybersecurity Analytics Team Lead</strong>, Deutsche Telekom</div>
-    </div>
-  </section>
-
-  <!-- Skills ===================================================== -->
-  <section id="skills" class="section" data-reveal>
-    <h2 class="section-heading">$ cat ./skills.json</h2>
-
-<pre class="skills-json"><code>{
-  <span class="key">"data_and_analytics"</span><span class="punct">:</span> [
-    <span class="val">"PostgreSQL"</span>, <span class="val">"SQL"</span>, <span class="val">"T-SQL"</span>,
-    <span class="val">"GA4"</span>, <span class="val">"GTM"</span>,
-    <span class="val">"Power BI"</span>, <span class="val">"Excel"</span>,
-    <span class="val">"Data modeling"</span>, <span class="val">"Query optimization"</span>,
-    <span class="val">"Event tracking"</span>, <span class="val">"Conversion analytics"</span>,
-    <span class="val">"ETL pipeline design"</span>
-  ]<span class="punct">,</span>
-  <span class="key">"programming"</span><span class="punct">:</span> [
-    <span class="val">"Python (Pandas, NumPy, scikit-learn)"</span>,
-    <span class="val">"TypeScript"</span>, <span class="val">"JavaScript"</span>,
-    <span class="val">"React"</span>, <span class="val">"Node.js"</span>,
-    <span class="val">"REST APIs"</span>
-  ]<span class="punct">,</span>
-  <span class="key">"ai_and_llm"</span><span class="punct">:</span> [
-    <span class="val">"Claude AI multi-agent systems"</span>,
-    <span class="val">"Hugging Face (BART, SentenceTransformer)"</span>,
-    <span class="val">"Process automation"</span>,
-    <span class="val">"Prompt engineering"</span>,
-    <span class="val">"AI workflow design"</span>
-  ]<span class="punct">,</span>
-  <span class="key">"devops_and_tools"</span><span class="punct">:</span> [
-    <span class="val">"Git"</span>, <span class="val">"GitHub Actions CI/CD"</span>,
-    <span class="val">"Railway"</span>, <span class="val">"Strapi CMS"</span>,
-    <span class="val">"Cloudinary"</span>, <span class="val">"Playwright"</span>,
-    <span class="val">"Model Context Protocol (MCP)"</span>
-  ]<span class="punct">,</span>
-  <span class="key">"education"</span><span class="punct">:</span> [
-    <span class="val">"B.A. Management Information Systems &mdash; Peres Academic Center"</span>,
-    <span class="val">"Data Analyst Professional Certification &mdash; John Bryce College"</span>
-  ]<span class="punct">,</span>
-  <span class="key">"languages"</span><span class="punct">:</span> [
-    <span class="val">"Hebrew (Native)"</span>,
-    <span class="val">"English (Fluent)"</span>,
-    <span class="val">"Russian (Native)"</span>
-  ]
-}</code></pre>
-
-    <div class="skill-bars" data-reveal>
-      <div class="skill-bar-row">
-        <span class="skill-bar-label">data</span>
-        <span class="skill-bar"><span class="filled">████████████████</span><span class="empty">████</span></span>
-        <span class="skill-bar-ctx">3+ yrs · production</span>
-      </div>
-      <div class="skill-bar-row">
-        <span class="skill-bar-label">python</span>
-        <span class="skill-bar"><span class="filled">██████████████████</span><span class="empty">██</span></span>
-        <span class="skill-bar-ctx">4+ yrs · daily driver</span>
-      </div>
-      <div class="skill-bar-row">
-        <span class="skill-bar-label">ai/llm</span>
-        <span class="skill-bar"><span class="filled">████████████████</span><span class="empty">████</span></span>
-        <span class="skill-bar-ctx">2+ yrs · multi-agent</span>
-      </div>
-      <div class="skill-bar-row">
-        <span class="skill-bar-label">devops</span>
-        <span class="skill-bar"><span class="filled">██████████████</span><span class="empty">██████</span></span>
-        <span class="skill-bar-ctx">2+ yrs · CI/CD</span>
-      </div>
-      <div class="skill-bar-row">
-        <span class="skill-bar-label">frontend</span>
-        <span class="skill-bar"><span class="filled">██████████████</span><span class="empty">██████</span></span>
-        <span class="skill-bar-ctx">1+ yr · React</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- Looking for ===================================================== -->
-  <section id="looking-for" class="section" data-reveal>
-    <h2 class="section-heading">$ cat ./looking_for.md</h2>
-    <div class="looking-for-grid">
-      <div class="lf-item">
-        <span class="lf-key">roles</span>
-        <span class="lf-val">Data Analyst · Data Engineer · BI Developer · AI Solutions Developer</span>
-      </div>
-
-      <div class="lf-item">
-        <span class="lf-key">location</span>
-        <span class="lf-val">Hybrid (Gush Dan area) · Open to full remote</span>
-      </div>
-      <div class="lf-item">
-        <span class="lf-key">when</span>
-        <span class="lf-val">Available immediately</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- Terminal ===================================================== -->
-  <section id="terminal" class="section" data-reveal>
-    <h2 class="section-heading">$ interactive --mode=explore</h2>
-    <div class="terminal-interactive">
-      <div class="terminal-output" id="terminal-output">
-        <div class="line dim">Type a command and press Enter. Try: help, ls, cat about.txt, whoami</div>
-      </div>
-      <div class="terminal-input-row">
-        <span class="prompt">guest@nikita-sonkin:~$</span>
-        <input type="text" class="terminal-input" id="terminal-input" autocomplete="off" spellcheck="false" aria-label="Terminal command input">
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact ===================================================== -->
-  <section id="contact" class="section" data-reveal>
-    <h2 class="section-heading">$ ./contact.sh</h2>
-
-    <div class="contact-list">
-
-      <div class="contact-row">
-        <span class="contact-label">email</span>
-        <span class="contact-value">nikita.sonkin@gmail.com</span>
-        <a href="mailto:nikita.sonkin@gmail.com" class="link-tag">[ open mail ]</a>
-        <button type="button" class="link-tag" data-copy="nikita.sonkin@gmail.com">[ copy ]</button>
-      </div>
-
-      <div class="contact-row">
-        <span class="contact-label">linkedin</span>
-        <span class="contact-value">/in/nikita-sonkin</span>
-        <a href="https://www.linkedin.com/in/nikita-sonkin/" target="_blank" rel="noopener" class="link-tag">[ open ]</a>
-      </div>
-
-      <div class="contact-row">
-        <span class="contact-label">github</span>
-        <span class="contact-value">/nikitasonkin</span>
-        <a href="https://github.com/nikitasonkin" target="_blank" rel="noopener" class="link-tag">[ open ]</a>
-      </div>
-
-      <div class="contact-row">
-        <span class="contact-label">phone</span>
-        <span class="contact-value">053-625-6978</span>
-        <button type="button" class="link-tag" data-copy="0536256978">[ copy ]</button>
-      </div>
-
-    </div>
-
-    <div class="cv-download">
-      <div class="cv-buttons">
-        <a href="assets/files/Nikita_Sonkin_Resume_EN.pdf" class="cta cta--big" download>
-          [ &darr; resume_en.pdf ]
-        </a>
-        <a href="assets/files/Nikita_Sonkin_Resume_HE.pdf" class="cta cta--big" download>
-          [ &darr; resume_he.pdf ]
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer ===================================================== -->
-  <footer class="footer">
-    <div class="footer-line">$ uptime</div>
-    <div class="footer-line">last updated: <span id="last-update">2026.04.26</span> &middot; built with HTML, CSS, and care</div>
-  </footer>
-
-</main>
-
-<!-- Back to top -->
-<button class="back-to-top" id="back-to-top" aria-label="Back to top">[ ^ top ]</button>
-
-<!-- Status bar -->
-<div class="status-bar">
-  <div class="status-bar-left">
-    <span class="status-mode">NORMAL</span>
-    <span class="status-sep">|</span>
-    <span>portfolio.html</span>
-    <span class="status-sep">|</span>
-    <span id="status-section">hero</span>
-  </div>
-  <div class="status-bar-right">
-    <span>utf-8</span>
-    <span class="status-sep">|</span>
-    <span id="status-scroll">0%</span>
-    <span class="status-sep">|</span>
-    <span id="status-clock">00:00:00</span>
-  </div>
 </div>
+</header>
 
-<script src="assets/js/main.js"></script>
+<section id="top" style="background: #FFFFFF">
+<div style="max-width: 1120px; margin: 0 auto; padding: 76px 32px 72px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<p style="font-size: 15px; font-weight: 600; color: #1D4ED8">Data Analyst · עבודה בשילוב AI</p>
+<h1 style="font-size: 52px; line-height: 1.15; font-weight: 700">אני בודק שהמספרים נכונים, ואז הופך אותם להחלטה.</h1>
+<p style="font-size: 19px; line-height: 1.7; color: #1E293B; max-width: 560px">אני מלווה ניתוח מקצה לקצה: מגדיר מדדים, בודק את איכות הנתונים, מנתח ב-SQL וב-Python ובונה דשבורדים ב-Power BI. בסוף כל ניתוח יש תובנה ברורה והמלצה למקבלי ההחלטות. אני נעזר בכלי AI, ובודק כל תוצאה מול המקור.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#projects" style="background: #1D4ED8; color: #FFFFFF; padding: 14px 24px; border-radius: 8px; font-weight: 600; font-size: 17px">לפרויקטים</a>
+<a href="#contact" style="background: #FFFFFF; color: #0F172A; padding: 13px 24px; border-radius: 8px; font-weight: 600; font-size: 17px; border: 1px solid #CBD5E1">יצירת קשר</a>
+</div>
+</div>
+<div style="flex: 1 1 340px; min-width: 0; background: #1D4ED8; border-radius: 16px; padding: 14px 26px; display: flex; flex-direction: column">
+<div style="display: flex; flex-direction: column; gap: 2px; padding: 12px 0; border-top: 0"><p style="font-size: 13px; font-weight: 600; color: #DBEAFE">ניסיון</p><p style="font-size: 17px; font-weight: 500; color: #FFFFFF">Nano Solar Energy, Deutsche Telekom</p></div>
+<div style="display: flex; flex-direction: column; gap: 2px; padding: 12px 0; border-top: 1px solid #3B6FE8"><p style="font-size: 13px; font-weight: 600; color: #DBEAFE">כלים</p><p style="font-size: 17px; font-weight: 500; color: #FFFFFF">SQL, Power BI, Excel, Python, GA4</p></div>
+<div style="display: flex; flex-direction: column; gap: 2px; padding: 12px 0; border-top: 1px solid #3B6FE8"><p style="font-size: 13px; font-weight: 600; color: #DBEAFE">השכלה</p><p style="font-size: 17px; font-weight: 500; color: #FFFFFF">תואר ראשון במערכות מידע ניהוליות, ממוצע 92</p></div>
+<div style="display: flex; flex-direction: column; gap: 2px; padding: 12px 0; border-top: 1px solid #3B6FE8"><p style="font-size: 13px; font-weight: 600; color: #DBEAFE">שפות</p><p style="font-size: 17px; font-weight: 500; color: #FFFFFF">עברית, רוסית, אנגלית</p></div>
+</div>
+</div>
+</section>
+
+<section id="projects" style="background: #F3F6FB">
+<div style="max-width: 1120px; margin: 0 auto; padding: 72px 32px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 8px; max-width: 720px">
+<h2 style="font-size: 36px; line-height: 1.25; font-weight: 700">פרויקטים</h2>
+<p style="font-size: 18px; line-height: 1.7; color: #1E293B">בכל פרויקט: שאלה עסקית, בדיקת נתונים, ממצא והמלצה.</p>
+</div>
+<article style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 16px; overflow: hidden; display: flex; flex-wrap: wrap">
+<div style="flex: 999 1 480px; min-width: 0; padding: 30px; display: flex; flex-direction: column; gap: 12px">
+<p style="font-size: 14px; font-weight: 600; color: #334155">BI מקצה לקצה · Deutsche Telekom</p>
+<h3 style="font-size: 26px; line-height: 1.3; font-weight: 700">מגמות סייבר אמיתיות מתוך 5,600 כתבות</h3>
+<p style="font-size: 16px; line-height: 1.7; color: #1E293B"><span style="font-weight: 700; color: #0F172A">השאלה.</span> אילו סיפורי סייבר באמת צומחים, ואילו הם רעש או אותו סיפור שחוזר?</p>
+<p style="font-size: 14px; color: #334155">Python · SQL Server · Power BI · DAX</p>
+<a href="cyber-trends.html" style="align-self: flex-start; background: #1D4ED8; color: #FFFFFF; padding: 12px 20px; border-radius: 8px; font-weight: 600; font-size: 16px; margin-top: 6px">לפרויקט המלא ←</a>
+</div>
+<div style="flex: 1 1 340px; min-width: 0; background: #EFF6FF; border-right: 1px solid #BFDBFE; padding: 26px; display: flex; flex-direction: column; gap: 12px; justify-content: center">
+<img loading="lazy" src="assets/img/dt-overview.jpg" alt="עמוד הסקירה בדוח Power BI של הפרויקט" style="width: 100%; border-radius: 8px; border: 1px solid #BFDBFE">
+<p style="font-size: 13px; font-weight: 700; color: #1D4ED8">הממצא המרכזי</p>
+<p style="font-size: 40px; font-weight: 700; line-height: 1.1; color: #0F172A">1,297</p>
+<p style="font-size: 16px; line-height: 1.65; color: #1E293B">כפילויות זוהו והוסרו. מתוך 261 נושאים נשארו 47 מגמות אמיתיות.</p>
+</div>
+</article>
+<article style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 16px; overflow: hidden; display: flex; flex-wrap: wrap">
+<div style="flex: 999 1 480px; min-width: 0; padding: 30px; display: flex; flex-direction: column; gap: 12px">
+<p style="font-size: 14px; font-weight: 600; color: #334155">אנליטיקס שיווקי · Nano Solar Energy</p>
+<h3 style="font-size: 26px; line-height: 1.3; font-weight: 700">קמפיין שנראה מצליח ולא הביא לקוחות</h3>
+<p style="font-size: 16px; line-height: 1.7; color: #1E293B"><span style="font-weight: 700; color: #0F172A">השאלה.</span> האם ההמרות שהפלטפורמה מדווחת הן לידים אמיתיים?</p>
+<p style="font-size: 14px; color: #334155">Google Ads · GA4 · GTM · SQL</p>
+<a href="campaign.html" style="align-self: flex-start; background: #1D4ED8; color: #FFFFFF; padding: 12px 20px; border-radius: 8px; font-weight: 600; font-size: 16px; margin-top: 6px">לפרויקט המלא ←</a>
+</div>
+<div style="flex: 1 1 340px; min-width: 0; background: #EFF6FF; border-right: 1px solid #BFDBFE; padding: 26px; display: flex; flex-direction: column; gap: 12px; justify-content: center">
+<div style="background: #FFFFFF; border: 1px solid #BFDBFE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px"><div style="display: flex; align-items: center; gap: 10px"><span style="font-size: 13px; color: #334155; width: 104px; flex-shrink: 0">המרות מדווחות</span><div style="flex: 1; height: 12px; background: #64748B; border-radius: 4px"></div></div><div style="display: flex; align-items: center; gap: 10px"><span style="font-size: 13px; color: #334155; width: 104px; flex-shrink: 0">לידים אמיתיים</span><div style="width: 6px; height: 12px; background: #1D4ED8; border-radius: 4px"></div></div><p style="font-size: 12px; color: #334155">נתונים להמחשה</p></div>
+<p style="font-size: 13px; font-weight: 700; color: #1D4ED8">הממצא המרכזי</p>
+<p style="font-size: 16px; line-height: 1.65; color: #1E293B">כמעט כל ההמרות המדווחות היו צפיות בדף, ואף ליד במסד לא הגיע מהמודעות.</p>
+</div>
+</article>
+<article style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 16px; overflow: hidden; display: flex; flex-wrap: wrap">
+<div style="flex: 999 1 480px; min-width: 0; padding: 30px; display: flex; flex-direction: column; gap: 12px">
+<p style="font-size: 14px; font-weight: 600; color: #334155">איכות נתונים ומדידה · Nano Solar Energy</p>
+<h3 style="font-size: 26px; line-height: 1.3; font-weight: 700">נתוני לידים שאפשר לסמוך עליהם, מאפס</h3>
+<p style="font-size: 16px; line-height: 1.7; color: #1E293B"><span style="font-weight: 700; color: #0F172A">השאלה.</span> מאיפה מגיע כל ליד, והאם אפשר לסמוך על המספרים?</p>
+<p style="font-size: 14px; color: #334155">PostgreSQL · Strapi · GTM · GA4</p>
+<a href="lead-data.html" style="align-self: flex-start; background: #1D4ED8; color: #FFFFFF; padding: 12px 20px; border-radius: 8px; font-weight: 600; font-size: 16px; margin-top: 6px">לפרויקט המלא ←</a>
+</div>
+<div style="flex: 1 1 340px; min-width: 0; background: #EFF6FF; border-right: 1px solid #BFDBFE; padding: 26px; display: flex; flex-direction: column; gap: 12px; justify-content: center">
+<div style="background: #FFFFFF; border: 1px solid #BFDBFE; border-radius: 10px; padding: 14px; display: flex; flex-wrap: wrap; gap: 6px; font-size: 13px"><span style="border: 1px solid #CBD5E1; border-radius: 6px; padding: 5px 9px">טופס</span><span style="border: 1px solid #CBD5E1; border-radius: 6px; padding: 5px 9px">← זיהוי מקור</span><span style="border: 1px solid #CBD5E1; border-radius: 6px; padding: 5px 9px">← שמירה במסד</span><span style="background: #1D4ED8; color: #FFFFFF; border-radius: 6px; padding: 5px 9px">← המרה</span></div>
+<p style="font-size: 13px; font-weight: 700; color: #1D4ED8">הממצא המרכזי</p>
+<p style="font-size: 16px; line-height: 1.65; color: #1E293B">כל ליד נשמר עם מקור ההגעה שלו, והמרה נספרת רק אחרי שהליד באמת נשמר.</p>
+</div>
+</article>
+</div>
+</section>
+
+<section id="method" style="background: #FFFFFF">
+<div style="max-width: 1120px; margin: 0 auto; padding: 72px 32px; display: flex; flex-direction: column; gap: 24px">
+<h2 style="font-size: 36px; line-height: 1.25; font-weight: 700">איך אני עובד</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px">
+<div style="background: #F3F6FB; border: 1px solid #E2E8F0; border-radius: 12px; padding: 18px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 14px; font-weight: 700; color: #1D4ED8">01</p><h3 style="font-size: 18px; font-weight: 700">שאלה</h3><p style="font-size: 15px; line-height: 1.6; color: #1E293B">איזו החלטה תלויה בתשובה.</p></div>
+<div style="background: #F3F6FB; border: 1px solid #E2E8F0; border-radius: 12px; padding: 18px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 14px; font-weight: 700; color: #1D4ED8">02</p><h3 style="font-size: 18px; font-weight: 700">בדיקת נתונים</h3><p style="font-size: 15px; line-height: 1.6; color: #1E293B">כפילויות, חוסרים, ומה המדד באמת סופר.</p></div>
+<div style="background: #F3F6FB; border: 1px solid #E2E8F0; border-radius: 12px; padding: 18px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 14px; font-weight: 700; color: #1D4ED8">03</p><h3 style="font-size: 18px; font-weight: 700">ניתוח</h3><p style="font-size: 15px; line-height: 1.6; color: #1E293B">קודם SQL ו-Python, ואחר כך דשבורד.</p></div>
+<div style="background: #F3F6FB; border: 1px solid #E2E8F0; border-radius: 12px; padding: 18px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 14px; font-weight: 700; color: #1D4ED8">04</p><h3 style="font-size: 18px; font-weight: 700">אתגור</h3><p style="font-size: 15px; line-height: 1.6; color: #1E293B">השוואה למקור שני.</p></div>
+<div style="background: #F3F6FB; border: 1px solid #E2E8F0; border-radius: 12px; padding: 18px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 14px; font-weight: 700; color: #1D4ED8">05</p><h3 style="font-size: 18px; font-weight: 700">המלצה</h3><p style="font-size: 15px; line-height: 1.6; color: #1E293B">מספר, משמעות ופעולה.</p></div>
+</div>
+<p style="font-size: 16px; line-height: 1.7; color: #1E293B; background: #EFF6FF; border: 1px solid #BFDBFE; border-radius: 12px; padding: 18px 22px"><span style="font-weight: 700; color: #0F172A">עבודה עם AI.</span> אני משתמש ב-Claude Code כדי לבנות ולסרוק נתונים מהר יותר. כל שינוי מתחיל בתוכנית שאני מאשר, עובר בדיקות אוטומטיות, ונבדק מול מקור שני.</p>
+</div>
+</section>
+
+<section id="experience" style="background: #F3F6FB">
+<div style="max-width: 1120px; margin: 0 auto; padding: 72px 32px; display: flex; flex-direction: column; gap: 24px">
+<h2 style="font-size: 36px; line-height: 1.25; font-weight: 700">ניסיון וכלים</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 24px">
+<div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; padding: 10px 24px; display: flex; flex-direction: column">
+<div style="display: flex; flex-direction: column; gap: 2px; padding: 14px 0; border-top: 0"><p style="font-size: 17px; font-weight: 700">Nano Solar Energy</p><p style="font-size: 15px; color: #1E293B">Data Analyst and Technical Lead</p><p style="font-size: 14px; color: #334155">06/2025 - היום</p></div>
+<div style="display: flex; flex-direction: column; gap: 2px; padding: 14px 0; border-top: 1px solid #E2E8F0"><p style="font-size: 17px; font-weight: 700">Deutsche Telekom</p><p style="font-size: 15px; color: #1E293B">AI and Data Analyst Intern</p><p style="font-size: 14px; color: #334155">01/2025 - 08/2025</p></div>
+<div style="display: flex; flex-direction: column; gap: 2px; padding: 14px 0; border-top: 1px solid #E2E8F0"><p style="font-size: 17px; font-weight: 700">Rewire</p><p style="font-size: 15px; color: #1E293B">מנתח מערכות CRM</p><p style="font-size: 14px; color: #334155">2023 - 2024</p></div>
+<div style="display: flex; flex-direction: column; gap: 2px; padding: 14px 0; border-top: 1px solid #E2E8F0"><p style="font-size: 17px; font-weight: 700">Teva</p><p style="font-size: 15px; color: #1E293B">תמיכה טכנית</p><p style="font-size: 14px; color: #334155">2022 - 2023</p></div>
+<div style="display: flex; flex-direction: column; gap: 2px; padding: 14px 0; border-top: 1px solid #E2E8F0"><p style="font-size: 17px; font-weight: 700">תואר ראשון במערכות מידע ניהוליות</p><p style="font-size: 15px; color: #1E293B">המרכז האקדמי פרס, מסלול Data Analyst עם ג'ון ברייס</p><p style="font-size: 14px; color: #334155">08/2025</p></div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; padding: 10px 24px; display: flex; flex-direction: column">
+<div style="display: flex; flex-direction: column; gap: 2px; padding: 14px 0; border-top: 0"><p style="font-size: 17px; font-weight: 700">SQL</p><p style="font-size: 15px; line-height: 1.6; color: #1E293B">סכמה לתהליך החדשות ב-SQL Server, וניתוח בקריאה בלבד של נתוני לידים ב-PostgreSQL.</p><p style="font-size: 14px; font-weight: 600; color: #1D4ED8">הוכחה: Deutsche Telekom, Nano Solar</p></div>
+<div style="display: flex; flex-direction: column; gap: 2px; padding: 14px 0; border-top: 1px solid #E2E8F0"><p style="font-size: 17px; font-weight: 700">Power BI</p><p style="font-size: 15px; line-height: 1.6; color: #1E293B">מודל נתונים, מדדי DAX, ממוצע נע של 7 ימים ותחזית.</p><p style="font-size: 14px; font-weight: 600; color: #1D4ED8">הוכחה: Deutsche Telekom</p></div>
+<div style="display: flex; flex-direction: column; gap: 2px; padding: 14px 0; border-top: 1px solid #E2E8F0"><p style="font-size: 17px; font-weight: 700">Python</p><p style="font-size: 15px; line-height: 1.6; color: #1E293B">תהליך ETL, סיכום טקסט וקיבוץ של כתבות דומות.</p><p style="font-size: 14px; font-weight: 600; color: #1D4ED8">הוכחה: Deutsche Telekom</p></div>
+<div style="display: flex; flex-direction: column; gap: 2px; padding: 14px 0; border-top: 1px solid #E2E8F0"><p style="font-size: 17px; font-weight: 700">אנליטיקס אתרים</p><p style="font-size: 15px; line-height: 1.6; color: #1E293B">מדידת אירועים, ייחוס מקור ובדיקת המרות ב-GA4, ב-GTM וב-Google Ads.</p><p style="font-size: 14px; font-weight: 600; color: #1D4ED8">הוכחה: Nano Solar</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact" style="background: #1D4ED8">
+<div style="max-width: 1120px; margin: 0 auto; padding: 60px 32px; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-direction: column; gap: 8px; max-width: 700px">
+<h2 style="font-size: 34px; line-height: 1.3; font-weight: 700; color: #FFFFFF">מחפש תפקיד Data Analyst באזור תל אביב והמרכז.</h2>
+<p style="font-size: 17px; line-height: 1.6; color: #DBEAFE">משרד או היברידי. עברית ורוסית שפות אם, אנגלית שוטפת.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center">
+<a href="tel:+972536256978" style="background: #FFFFFF; color: #0F172A; padding: 14px 20px; border-radius: 8px; font-weight: 600; font-size: 16px"><span dir="ltr">053-625-6978</span></a>
+<a href="mailto:nikita.sonkin@gmail.com" style="background: #FFFFFF; color: #0F172A; padding: 14px 20px; border-radius: 8px; font-weight: 600; font-size: 16px"><span dir="ltr">nikita.sonkin@gmail.com</span></a>
+<a href="https://www.linkedin.com/in/nikita-sonkin/" style="color: #FFFFFF; padding: 13px 20px; border-radius: 8px; font-weight: 600; font-size: 16px; border: 1px solid #BFDBFE">LinkedIn</a>
+<a href="https://github.com/nikitasonkin" style="color: #FFFFFF; padding: 13px 20px; border-radius: 8px; font-weight: 600; font-size: 16px; border: 1px solid #BFDBFE">GitHub</a>
+<!-- קורות חיים: כשיש קובץ, שמים אותו בתיקייה assets/cv ומבטלים את ההערה בשורה הבאה -->
+<!-- <a href="assets/cv/Nikita_Sonkin_CV.pdf" style="color: #FFFFFF; padding: 13px 20px; border-radius: 8px; font-weight: 600; font-size: 16px; border: 1px solid #BFDBFE">קורות חיים</a> -->
+</div>
+</div>
+</section>
+
 </body>
 </html>
